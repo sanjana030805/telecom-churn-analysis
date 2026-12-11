@@ -1,0 +1,9 @@
+-- Copy these into Power BI -> New Measure
+Total Customers = COUNTROWS(customers)
+Churned Customers = CALCULATE(COUNTROWS(customers), customers[Churn]="Yes")
+Churn Rate % = DIVIDE([Churned Customers], [Total Customers]) * 100
+Avg Monthly Charges = AVERAGE(customers[MonthlyCharges])
+Avg Tenure = AVERAGE(customers[tenure])
+Monthly Revenue = SUM(customers[MonthlyCharges])
+Revenue at Risk (Yearly) = CALCULATE(SUM(customers[MonthlyCharges])*12, customers[Churn]="Yes")
+High Risk Customers = CALCULATE(COUNTROWS(customers), customers[Risk_Segment]="High Risk")
