@@ -72,5 +72,3 @@ Logistic Regression + Random Forest, Accuracy ~79%, AUC ~0.84
 ## Tools
 Python, Pandas, Matplotlib, Seaborn, Plotly, Scikit-learn, Streamlit, SQL/MySQL, Power BI
 
-## For Viva - 1 Minute
-"I analysed 7043 telecom customers. 26% churned. Contract is biggest driver. I built 4 risk segments, a prediction model with 0.84 AUC, SQL + Power BI + Streamlit dashboard, and gave 5 recommendations to cut churn to under 15%."
